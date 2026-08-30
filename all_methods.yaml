@@ -1,0 +1,426 @@
+---
+- "org.owasp.webgoat.lessons.xss.Comment: java.lang.String getUser()"
+- "org.owasp.webgoat.lessons.csrf.CSRFLogin: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(jakarta.servlet.http.HttpServletRequest)"
+- "org.owasp.webgoat.lessons.ssrf.SSRFTask2: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.csrf.CSRFConfirmFlag1: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson5b: org.owasp.webgoat.container.assignments.AttackResult\
+  \ injectableQuery(java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjection: java.lang.String\
+  \ getTitle()"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadRemoveUserInput: void <init>(java.lang.String,org.owasp.webgoat.container.session.WebSession)"
+- "org.owasp.webgoat.lessons.ssrf.SSRFTask2: org.owasp.webgoat.container.assignments.AttackResult\
+  \ furBall(java.lang.String)"
+- "org.owasp.webgoat.lessons.authbypass.AuthBypass: org.owasp.webgoat.container.lessons.Category\
+  \ getDefaultCategory()"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionLesson10a: void <init>()"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadBase: java.io.File cleanupAndCreateDirectoryForUser()"
+- "org.owasp.webgoat.lessons.xxe.Comment: java.lang.String getDateTime()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson5: void createUser()"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadBase: byte[] defaultImage()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson3: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.xxe.BlindSendFileAssignment: void <init>(java.lang.String,org.owasp.webgoat.lessons.xxe.CommentsCache)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson10: org.owasp.webgoat.container.assignments.AttackResult\
+  \ injectableQueryAvailability(java.lang.String)"
+- "org.owasp.webgoat.lessons.securepasswords.SecurePasswordsAssignment: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionLesson10b$JavaObjectFromString:\
+  \ void <init>(org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionLesson10b,java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadRetrieval: void <init>(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionLesson13: void <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.cryptography.HashingAssignment: java.lang.String getSha256(jakarta.servlet.http.HttpServletRequest)"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingLesson3: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.csrf.Review: void setUser(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionMitigations: org.owasp.webgoat.container.lessons.Category\
+  \ getDefaultCategory()"
+- "org.owasp.webgoat.lessons.csrf.Review: void <init>()"
+- "org.owasp.webgoat.lessons.ssrf.SSRFTask2: org.owasp.webgoat.container.assignments.AttackResult\
+  \ getFailedResult(java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.stored.CrossSiteScriptingStored: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson8: org.owasp.webgoat.container.assignments.AttackResult\
+  \ injectableQueryConfidentiality(java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadBase: void <init>(java.lang.String,org.owasp.webgoat.container.session.WebSession)"
+- "org.owasp.webgoat.lessons.xxe.Ping: void <clinit>()"
+- "org.owasp.webgoat.lessons.cryptography.SigningAssignment: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(jakarta.servlet.http.HttpServletRequest,java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.xxe.CommentsCache: void reset(org.owasp.webgoat.container.users.WebGoatUser)"
+- "org.owasp.webgoat.lessons.xxe.ContentTypeAssignment: void lambda$createNewUser$0(org.owasp.webgoat.lessons.xxe.Comment)"
+- "org.owasp.webgoat.lessons.csrf.CSRFFeedback: void <init>()"
+- "org.owasp.webgoat.lessons.xxe.ContentTypeAssignment: boolean checkSolution(org.owasp.webgoat.lessons.xxe.Comment)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson8: void log(java.sql.Connection,java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingLesson5a: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionQuiz: void <init>()"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingQuiz: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String[],java.lang.String[],java.lang.String[],java.lang.String[],java.lang.String[])"
+- "org.owasp.webgoat.lessons.xxe.CommentsCache: void initDefaultComments()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson3: void <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.xxe.User: java.lang.String getPassword()"
+- "org.owasp.webgoat.lessons.ssrf.SSRFTask1: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.cryptography.SigningAssignment: void <init>()"
+- "org.owasp.webgoat.lessons.xss.Comment: void setDateTime(java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScripting: org.owasp.webgoat.container.lessons.Category\
+  \ getDefaultCategory()"
+- "org.owasp.webgoat.lessons.csrf.CSRF: void <init>()"
+- "org.owasp.webgoat.lessons.xss.DOMCrossSiteScripting: void <init>()"
+- "org.owasp.webgoat.lessons.xss.Comment: void setText(java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadRetrieval: org.owasp.webgoat.container.assignments.AttackResult\
+  \ execute(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionLesson10b: void <init>()"
+- "org.owasp.webgoat.lessons.logging.LogSpoofing: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson4: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingLesson4: void <init>()"
+- "org.owasp.webgoat.lessons.csrf.CSRFFeedback: boolean hostOrRefererDifferentHost(jakarta.servlet.http.HttpServletRequest)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson5: boolean\
+  \ checkSolution(java.sql.Connection)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadBase: byte[] lambda$getProfilePictureAsBase64$1(java.io.File[],java.io.File)"
+- "org.owasp.webgoat.lessons.xxe.CommentsCache$Comments: void sort()"
+- "org.owasp.webgoat.lessons.logging.LogSpoofingTask: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.stored.CrossSiteScriptingStored: org.owasp.webgoat.container.lessons.Category\
+  \ getDefaultCategory()"
+- "org.owasp.webgoat.lessons.cryptography.CryptoUtil: java.lang.String signMessage(java.lang.String,java.security.PrivateKey)"
+- "org.owasp.webgoat.lessons.xxe.BlindSendFileAssignment: void <clinit>()"
+- "org.owasp.webgoat.lessons.xxe.SimpleXXE: boolean checkSolution(org.owasp.webgoat.lessons.xxe.Comment)"
+- "org.owasp.webgoat.lessons.csrf.CSRFConfirmFlag1: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.xxe.Comment: java.lang.String getText()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjection: void <init>()"
+- "org.owasp.webgoat.lessons.cryptography.CryptoUtil: java.lang.String getPrivateKeyInPEM(java.security.KeyPair)"
+- "org.owasp.webgoat.lessons.cryptography.Cryptography: java.lang.String getTitle()"
+- "org.owasp.webgoat.lessons.ssrf.SSRFTask1: void <init>()"
+- "org.owasp.webgoat.lessons.csrf.Review: java.lang.String getText()"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.Servers: void <clinit>()"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionChallengeLogin: org.owasp.webgoat.container.assignments.AttackResult\
+  \ login(java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadRemoveUserInput: org.owasp.webgoat.container.assignments.AttackResult\
+  \ uploadFileHandler(org.springframework.web.multipart.MultipartFile)"
+- "org.owasp.webgoat.lessons.securepasswords.SecurePasswordsAssignment: java.lang.String\
+  \ calculateTime(long)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.Servers$Server: java.lang.String\
+  \ getHostname()"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileZipSlip: org.owasp.webgoat.container.assignments.AttackResult\
+  \ processZipUpload(org.springframework.web.multipart.MultipartFile)"
+- "org.owasp.webgoat.lessons.cryptography.EncodingAssignment: java.lang.String getBasicAuth(java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.csrf.CSRFFeedback: org.owasp.webgoat.container.assignments.AttackResult\
+  \ flag(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.Servers$Server: java.lang.String\
+  \ getId()"
+- "org.owasp.webgoat.lessons.logging.LogBleedingTask: void generatePassword()"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUpload: org.owasp.webgoat.container.assignments.AttackResult\
+  \ uploadFileHandler(org.springframework.web.multipart.MultipartFile,java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingLesson4: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUpload: org.springframework.http.ResponseEntity\
+  \ getProfilePicture()"
+- "org.owasp.webgoat.lessons.cryptography.CryptoUtil: java.security.KeyPair generateKeyPair()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson9: org.owasp.webgoat.container.assignments.AttackResult\
+  \ injectableQueryIntegrity(java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.ssrf.SSRFTask1: org.owasp.webgoat.container.assignments.AttackResult\
+  \ stealTheCheese(java.lang.String)"
+- "org.owasp.webgoat.lessons.authbypass.AuthBypass: java.lang.String getTitle()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson5a: java.lang.String\
+  \ writeTable(java.sql.ResultSet,java.sql.ResultSetMetaData)"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingMitigation: org.owasp.webgoat.container.lessons.Category\
+  \ getDefaultCategory()"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionQuiz: boolean[] getResults()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson5: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionLesson10a: void <clinit>()"
+- "org.owasp.webgoat.lessons.csrf.CSRF: java.lang.String getTitle()"
+- "org.owasp.webgoat.lessons.xxe.SimpleXXE: org.owasp.webgoat.container.assignments.AttackResult\
+  \ createNewComment(jakarta.servlet.http.HttpServletRequest,java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScripting: java.lang.String getTitle()"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingLesson1: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.authbypass.AccountVerificationHelper: boolean didUserLikelylCheat(java.util.HashMap)"
+- "org.owasp.webgoat.lessons.xxe.CommentsCache: void <init>(org.owasp.webgoat.container.session.WebSession)"
+- "org.owasp.webgoat.lessons.xxe.BlindSendFileAssignment: void createSecretFileWithRandomContents(org.owasp.webgoat.container.users.WebGoatUser)"
+- "org.owasp.webgoat.lessons.cryptography.CryptoUtil: boolean verifyMessage(java.lang.String,java.lang.String,java.security.PublicKey)"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionLesson6a: void <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson2: org.owasp.webgoat.container.assignments.AttackResult\
+  \ injectableQuery(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson9: void <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson10: boolean\
+  \ tableExists(java.sql.Connection)"
+- "org.owasp.webgoat.lessons.xxe.BlindSendFileAssignment: org.owasp.webgoat.container.assignments.AttackResult\
+  \ addComment(java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadBase: org.springframework.http.ResponseEntity\
+  \ getProfilePicture()"
+- "org.owasp.webgoat.lessons.xxe.Ping: java.lang.String logRequest(java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.authbypass.VerifyAccount: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String,java.lang.String,jakarta.servlet.http.HttpServletRequest)"
+- "org.owasp.webgoat.lessons.csrf.Review: void setDateTime(java.lang.String)"
+- "org.owasp.webgoat.lessons.csrf.Review: void setText(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson4: org.owasp.webgoat.container.assignments.AttackResult\
+  \ injectableQuery(java.lang.String)"
+- "org.owasp.webgoat.lessons.xxe.Comment: void setDateTime(java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadFix: void <init>(java.lang.String,org.owasp.webgoat.container.session.WebSession)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson3: org.owasp.webgoat.container.assignments.AttackResult\
+  \ injectableQuery(java.lang.String)"
+- "org.owasp.webgoat.lessons.cryptography.SecureDefaultsAssignment: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionChallenge: org.owasp.webgoat.container.assignments.AttackResult\
+  \ checkArguments(java.lang.String,java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadBase: boolean attemptWasMade(java.io.File,java.io.File)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson5: org.owasp.webgoat.container.assignments.AttackResult\
+  \ injectableQuery(java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUpload: void <init>(java.lang.String,org.owasp.webgoat.container.session.WebSession)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadBase: org.owasp.webgoat.container.assignments.AttackResult\
+  \ solvedIt(java.io.File)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson2: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson9: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.Servers$Server: void <init>(org.owasp.webgoat.lessons.sqlinjection.mitigation.Servers,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.cryptography.Cryptography: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionLesson6b: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.csrf.Review: java.lang.Integer getStars()"
+- "org.owasp.webgoat.lessons.xxe.SimpleXXE: java.lang.String getSampleDTDFile()"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingLesson1: void <init>()"
+- "org.owasp.webgoat.lessons.csrf.Review: void <init>(java.lang.String,java.lang.String,java.lang.String,java.lang.Integer)"
+- "org.owasp.webgoat.lessons.xxe.XXE: java.lang.String getTitle()"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionAdvanced: void <init>()"
+- "org.owasp.webgoat.lessons.xxe.CommentsEndpoint: java.util.Collection retrieveComments()"
+- "org.owasp.webgoat.lessons.xxe.User: java.lang.String getUsername()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson8: java.lang.String\
+  \ generateTable(java.sql.ResultSet)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionLesson10a: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.Comment: java.lang.String getText()"
+- "org.owasp.webgoat.lessons.csrf.Review: java.lang.String getUser()"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.Servers: void <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.cryptography.SigningAssignment: void <clinit>()"
+- "org.owasp.webgoat.lessons.xss.stored.StoredCrossSiteScriptingVerifier: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson5a: org.owasp.webgoat.container.assignments.AttackResult\
+  \ injectableQuery(java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.stored.StoredXssComments: void <init>()"
+- "org.owasp.webgoat.lessons.xss.Comment: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson5b: void\
+  \ <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson5: void <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionMitigations: java.lang.String\
+  \ getTitle()"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.Servers: java.util.List sort(java.lang.String)"
+- "org.owasp.webgoat.lessons.xxe.XXE: org.owasp.webgoat.container.lessons.Category\
+  \ getDefaultCategory()"
+- "org.owasp.webgoat.lessons.pathtraversal.PathTraversal: org.owasp.webgoat.container.lessons.Category\
+  \ getDefaultCategory()"
+- "org.owasp.webgoat.lessons.cryptography.SigningAssignment: java.lang.String getPrivateKey(jakarta.servlet.http.HttpServletRequest)"
+- "org.owasp.webgoat.lessons.ssrf.SSRF: java.lang.String getTitle()"
+- "org.owasp.webgoat.lessons.cryptography.EncodingAssignment: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(jakarta.servlet.http.HttpServletRequest,java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.securepasswords.SecurePasswords: void <init>()"
+- "org.owasp.webgoat.lessons.cryptography.EncodingAssignment: java.lang.String getBasicAuth(jakarta.servlet.http.HttpServletRequest)"
+- "org.owasp.webgoat.lessons.csrf.CSRFGetFlag: java.util.Map invoke(jakarta.servlet.http.HttpServletRequest)"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionQuiz: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String[],java.lang.String[],java.lang.String[],java.lang.String[],java.lang.String[])"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson2: void <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson8: void <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.ssrf.SSRF: org.owasp.webgoat.container.lessons.Category\
+  \ getDefaultCategory()"
+- "org.owasp.webgoat.lessons.ssrf.SSRF: void <init>()"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingLesson6a: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.xxe.CommentsCache: org.owasp.webgoat.lessons.xxe.CommentsCache$Comments\
+  \ getComments()"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingLesson5a: void <clinit>()"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionLesson6b: void <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.logging.LogSpoofingTask: void <init>()"
+- "org.owasp.webgoat.lessons.csrf.CSRFFeedback: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(jakarta.servlet.http.HttpServletRequest,java.lang.String)"
+- "org.owasp.webgoat.lessons.csrf.CSRF: org.owasp.webgoat.container.lessons.Category\
+  \ getDefaultCategory()"
+- "org.owasp.webgoat.lessons.csrf.CSRFGetFlag: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson5a: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String,java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.xxe.Ping: void <init>()"
+- "org.owasp.webgoat.lessons.cryptography.CryptoUtil: void <clinit>()"
+- "org.owasp.webgoat.lessons.xss.stored.StoredXssComments: org.owasp.webgoat.container.assignments.AttackResult\
+  \ createNewComment(java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingQuiz: void <init>()"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadBase: byte[] getProfilePictureAsBase64()"
+- "org.owasp.webgoat.lessons.cryptography.SecureDefaultsAssignment: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.securepasswords.SecurePasswords: org.owasp.webgoat.container.lessons.Category\
+  \ getDefaultCategory()"
+- "org.owasp.webgoat.lessons.xxe.Comment: void <init>()"
+- "org.owasp.webgoat.lessons.cryptography.Cryptography: org.owasp.webgoat.container.lessons.Category\
+  \ getDefaultCategory()"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileZipSlip: org.springframework.http.ResponseEntity\
+  \ getProfilePicture()"
+- "org.owasp.webgoat.lessons.authbypass.AccountVerificationHelper: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionChallengeLogin: void\
+  \ <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileZipSlip: org.springframework.http.ResponseEntity\
+  \ getProfilePicture(java.lang.String)"
+- "org.owasp.webgoat.lessons.logging.LogSpoofing: org.owasp.webgoat.container.lessons.Category\
+  \ getDefaultCategory()"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionAdvanced: org.owasp.webgoat.container.lessons.Category\
+  \ getDefaultCategory()"
+- "org.owasp.webgoat.lessons.cryptography.EncodingAssignment: void <init>()"
+- "org.owasp.webgoat.lessons.cryptography.HashingAssignment: java.lang.String getMd5(jakarta.servlet.http.HttpServletRequest)"
+- "org.owasp.webgoat.lessons.xss.Comment: java.lang.String getDateTime()"
+- "org.owasp.webgoat.lessons.csrf.CSRFFeedback: boolean requestContainsWebGoatCookie(jakarta.servlet.http.Cookie[])"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingMitigation: void <init>()"
+- "org.owasp.webgoat.lessons.cryptography.XOREncodingAssignment: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.csrf.CSRFLogin: void <init>(org.owasp.webgoat.container.users.UserTrackerRepository)"
+- "org.owasp.webgoat.lessons.xss.stored.StoredCrossSiteScriptingVerifier: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.cryptography.HashingAssignment: void <init>()"
+- "org.owasp.webgoat.lessons.xxe.CommentsCache: void addComment(org.owasp.webgoat.lessons.xxe.Comment,boolean)"
+- "org.owasp.webgoat.lessons.authbypass.VerifyAccount: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson5a: void\
+  \ <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadRetrieval: void initAssignment()"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadFix: org.owasp.webgoat.container.assignments.AttackResult\
+  \ uploadFileHandler(org.springframework.web.multipart.MultipartFile,java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.Comment: void <init>(java.lang.String,java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadBase: org.owasp.webgoat.container.session.WebSession\
+  \ getWebSession()"
+- "org.owasp.webgoat.lessons.logging.LogBleedingTask: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.cryptography.CryptoUtil: boolean verifyAssignment(java.lang.String,java.lang.String,java.security.PublicKey)"
+- "org.owasp.webgoat.lessons.pathtraversal.PathTraversal: void <init>()"
+- "org.owasp.webgoat.lessons.cryptography.HashingAssignment: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(jakarta.servlet.http.HttpServletRequest,java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.stored.StoredXssComments: org.owasp.webgoat.lessons.xss.Comment\
+  \ parseJson(java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadRetrieval: void <clinit>()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson10: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadBase: boolean lambda$getProfilePictureAsBase64$0(java.io.File)"
+- "org.owasp.webgoat.lessons.cryptography.XOREncodingAssignment: void <init>()"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileZipSlip: org.owasp.webgoat.container.assignments.AttackResult\
+  \ uploadFileHandler(org.springframework.web.multipart.MultipartFile)"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingLesson5a: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.Integer,java.lang.Integer,java.lang.Integer,java.lang.Integer,java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.PathTraversal: java.lang.String getTitle()"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionLesson6a: org.owasp.webgoat.container.assignments.AttackResult\
+  \ injectableQuery(java.lang.String)"
+- "org.owasp.webgoat.lessons.xxe.CommentsCache: org.owasp.webgoat.lessons.xxe.Comment\
+  \ parseXml(java.lang.String)"
+- "org.owasp.webgoat.lessons.securepasswords.SecurePasswords: java.lang.String getTitle()"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingLesson3: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlOnlyInputValidationOnKeywords:\
+  \ org.owasp.webgoat.container.assignments.AttackResult attack(java.lang.String)"
+- "org.owasp.webgoat.lessons.xxe.Comment: java.lang.String toString()"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionLesson13: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.Servers$Server: java.lang.String\
+  \ getMac()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson10: void\
+  \ <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.authbypass.AccountVerificationHelper: boolean verifyAccount(java.lang.Integer,java.util.HashMap)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadFix: org.springframework.http.ResponseEntity\
+  \ getProfilePicture()"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson9: org.owasp.webgoat.container.assignments.AttackResult\
+  \ checkSalaryRanking(java.sql.Connection,java.lang.StringBuilder)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileZipSlip: void <init>(java.lang.String,org.owasp.webgoat.container.session.WebSession)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionLesson10b: boolean\
+  \ check_text(java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlOnlyInputValidationOnKeywords:\
+  \ void <init>(org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionLesson6a)"
+- "org.owasp.webgoat.lessons.xxe.CommentsEndpoint: void <init>(org.owasp.webgoat.lessons.xxe.CommentsCache)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjection: org.owasp.webgoat.container.lessons.Category\
+  \ getDefaultCategory()"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionLesson10b$JavaObjectFromString:\
+  \ java.lang.CharSequence getCharContent(boolean)"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingLesson6a: void <init>()"
+- "org.owasp.webgoat.lessons.authbypass.AuthBypass: void <init>()"
+- "org.owasp.webgoat.lessons.xxe.User: void setPassword(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.Servers$Server: java.lang.String\
+  \ getIp()"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadBase: org.owasp.webgoat.container.assignments.AttackResult\
+  \ execute(org.springframework.web.multipart.MultipartFile,java.lang.String)"
+- "org.owasp.webgoat.lessons.xxe.ContentTypeAssignment: void <init>()"
+- "org.owasp.webgoat.lessons.xxe.Comment: void setText(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson4: void <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.xxe.SimpleXXE: void <clinit>()"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionLesson10b: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson8: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.Servers$Server: java.lang.String\
+  \ getDescription()"
+- "org.owasp.webgoat.lessons.logging.LogBleedingTask: void <init>()"
+- "org.owasp.webgoat.lessons.securepasswords.SecurePasswordsAssignment: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadBase: java.lang.String getWebGoatHomeDirectory()"
+- "org.owasp.webgoat.lessons.xxe.XXE: void <init>()"
+- "org.owasp.webgoat.lessons.cryptography.HashingAssignment: void <clinit>()"
+- "org.owasp.webgoat.lessons.csrf.ForgedReviews: java.util.Collection retrieveReviews()"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlOnlyInputValidation: void\
+  \ <init>(org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionLesson6a)"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScripting: void <init>()"
+- "org.owasp.webgoat.lessons.xxe.CommentsCache$Comments: void <init>()"
+- "org.owasp.webgoat.lessons.csrf.Review: void setStars(java.lang.Integer)"
+- "org.owasp.webgoat.lessons.sqlinjection.introduction.SqlInjectionLesson5b: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String,java.lang.String,jakarta.servlet.http.HttpServletRequest)"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionLesson6a: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileZipSlip: void <clinit>()"
+- "org.owasp.webgoat.lessons.xxe.ContentTypeAssignment: void <clinit>()"
+- "org.owasp.webgoat.lessons.xxe.CommentsCache: void <clinit>()"
+- "org.owasp.webgoat.lessons.xss.stored.StoredXssComments: void <clinit>()"
+- "org.owasp.webgoat.lessons.xss.stored.StoredXssComments: java.util.Collection retrieveComments()"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionAdvanced: java.lang.String\
+  \ getTitle()"
+- "org.owasp.webgoat.lessons.csrf.CSRFLogin: void markAssignmentSolvedWithRealUser(java.lang.String)"
+- "org.owasp.webgoat.lessons.xxe.Comment: void <init>(java.lang.String,java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.csrf.ForgedReviews: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionChallenge: org.owasp.webgoat.container.assignments.AttackResult\
+  \ registerNewUser(java.lang.String,java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionChallenge: void <clinit>()"
+- "org.owasp.webgoat.lessons.xxe.Comment: void setUser(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.Servers$Server: java.lang.String\
+  \ getStatus()"
+- "org.owasp.webgoat.lessons.csrf.ForgedReviews: void <clinit>()"
+- "org.owasp.webgoat.lessons.cryptography.HashingAssignment: java.lang.String getHash(java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileZipSlip: org.owasp.webgoat.container.assignments.AttackResult\
+  \ isSolved(byte[],byte[])"
+- "org.owasp.webgoat.lessons.cryptography.CryptoUtil: java.security.PrivateKey getPrivateKeyFromPEM(java.lang.String)"
+- "org.owasp.webgoat.lessons.csrf.Review: java.lang.String getDateTime()"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingMitigation: java.lang.String getTitle()"
+- "org.owasp.webgoat.lessons.xxe.User: void setUsername(java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.DOMCrossSiteScriptingVerifier: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionMitigations: void\
+  \ <init>()"
+- "org.owasp.webgoat.lessons.authbypass.AccountVerificationHelper: void <clinit>()"
+- "org.owasp.webgoat.lessons.csrf.ForgedReviews: org.owasp.webgoat.container.assignments.AttackResult\
+  \ createNewReview(java.lang.String,java.lang.Integer,java.lang.String,jakarta.servlet.http.HttpServletRequest)"
+- "org.owasp.webgoat.lessons.pathtraversal.ProfileUploadRetrieval: org.springframework.http.ResponseEntity\
+  \ getProfilePicture(jakarta.servlet.http.HttpServletRequest)"
+- "org.owasp.webgoat.lessons.xss.Comment: void setUser(java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.DOMCrossSiteScriptingVerifier: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionLesson13: void <clinit>()"
+- "org.owasp.webgoat.lessons.xxe.SimpleXXE: void <init>()"
+- "org.owasp.webgoat.lessons.xss.CrossSiteScriptingQuiz: boolean[] getResults()"
+- "org.owasp.webgoat.lessons.logging.LogSpoofing: java.lang.String getTitle()"
+- "org.owasp.webgoat.lessons.xxe.CommentsCache: java.util.Optional parseJson(java.lang.String)"
+- "org.owasp.webgoat.lessons.xxe.User: void <init>()"
+- "org.owasp.webgoat.lessons.xxe.ContentTypeAssignment: org.owasp.webgoat.container.assignments.AttackResult\
+  \ createNewUser(jakarta.servlet.http.HttpServletRequest,java.lang.String,java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionLesson6b: java.lang.String\
+  \ getPassword()"
+- "org.owasp.webgoat.lessons.xxe.BlindSendFileAssignment: void initialize(org.owasp.webgoat.container.users.WebGoatUser)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionLesson10b: javax.tools.SimpleJavaFileObject\
+  \ getJavaFileContentsAsString(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.advanced.SqlInjectionChallenge: void <init>(org.owasp.webgoat.container.LessonDataSource)"
+- "org.owasp.webgoat.lessons.cryptography.CryptoUtil: void <init>()"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlOnlyInputValidation: org.owasp.webgoat.container.assignments.AttackResult\
+  \ attack(java.lang.String)"
+- "org.owasp.webgoat.lessons.sqlinjection.mitigation.SqlInjectionLesson10b: java.util.List\
+  \ compileFromString(java.lang.String)"
+- "org.owasp.webgoat.lessons.xss.stored.CrossSiteScriptingStored: java.lang.String\
+  \ getTitle()"
+- "org.owasp.webgoat.lessons.authbypass.VerifyAccount: java.util.HashMap parseSecQuestions(jakarta.servlet.http.HttpServletRequest)"
+- "org.owasp.webgoat.lessons.xxe.Comment: java.lang.String getUser()"
+- "org.owasp.webgoat.lessons.xss.DOMCrossSiteScripting: org.owasp.webgoat.container.assignments.AttackResult\
+  \ completed(java.lang.Integer,java.lang.Integer,jakarta.servlet.http.HttpServletRequest)"
+- "org.owasp.webgoat.lessons.ssrf.SSRFTask2: void <init>()"
